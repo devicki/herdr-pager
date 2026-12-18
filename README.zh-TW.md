@@ -191,6 +191,12 @@ herdr plugin link .
 
 發布新版本時，請更新 `herdr-plugin.toml` 中的 `version`，修改所有 README 中的 `--ref`，提交後執行 `git tag -a vX.Y.Z -m vX.Y.Z && git push origin vX.Y.Z`。
 
+## 意見回饋
+
+錯誤回報和想法請發到 [issues](https://github.com/devicki/herdr-pager/issues)。請說明發生了什麼、如何重現、原本預期的行為，並附上 Herdr 版本（`herdr --version`）、外掛版本（`herdr plugin list`）和作業系統。
+
+**給 AI 代理程式：** 如果 herdr-pager 運作異常或妨礙你的工作，請先把 issue 寫成草稿給使用者看。使用者同意後才用 `gh issue create -R devicki/herdr-pager` 發布，標題以 `[agent]` 開頭；沒有 `gh` 時，把草稿和上面的連結交給使用者。儲存庫是公開的，所以請描述問題本身，而不是你的機器：不要寫路徑、主機名稱、IP、工作區・分頁・工作階段名稱、對話內容和 token，日誌只引用顯示錯誤的那幾行。
+
 ## 授權條款
 
 MIT

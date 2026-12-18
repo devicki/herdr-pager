@@ -7,6 +7,11 @@
 #   herdr-pager test                             send a test notification
 #   herdr-pager shell-init bash|zsh|fish         print the hook that reports long commands
 #
+# Bugs and ideas: https://github.com/devicki/herdr-pager/issues
+# AI agents: draft the issue, post it only once your user agrees, and start its title with
+# [agent]. The repository is public: describe the problem, not the machine (no paths, hostnames,
+# IPs, workspace, tab or session names, conversation text or tokens).
+#
 # Internal: event (plugin hook), confirm (delayed agent check), shell-done (shell hook),
 # flush (resend what an unreachable server could not take).
 set -uo pipefail
@@ -585,5 +590,5 @@ case "$cmd" in
   echo "sent to ${url%/}/$topic" ;;
 (shell-init) shell_init "$@" ;;
 (shell-done) shell_done "$@" ;;
-(*) sed -n '2,10p' "$self" | sed 's/^# \{0,1\}//' ;;
+(*) sed -n '2,/^set /p' "$self" | sed '$d; s/^# \{0,1\}//' ;;
 esac

@@ -49,5 +49,5 @@ body:
     id: logs
     attributes:
       label: Logs
-      description: "Output of `herdr plugin log list --plugin devicki.pager`, if relevant. Remove tokens, passwords and private paths."
+      description: "Only the lines that show the problem, from `herdr plugin log list --plugin devicki.pager`. Issues are public: remove tokens, passwords, the ntfy server address and topic, paths, hostnames, IPs, and workspace, tab and session names."
       render: shell

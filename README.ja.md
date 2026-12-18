@@ -81,7 +81,7 @@ iOS で使う場合は `upstream-base-url: "https://ntfy.sh"` をそのまま残
 ### 2. プラグイン(アカウントごと)
 
 ```sh
-herdr plugin install devicki/herdr-pager --ref v0.9.0
+herdr plugin install devicki/herdr-pager --ref v0.9.1
 ```
 
 インストールするとすぐに動作し、再起動は不要です。初回の実行時に、スクリプト、cron、シェルフックから使えるよう `herdr-pager` コマンドを `~/.local/bin` にリンクします。
@@ -176,7 +176,7 @@ ntfy は 4096 バイトを超えるメッセージを添付ファイルに変換
 Herdr にはアップデートコマンドがないため、新しいタグで再インストールします。`pager.conf` と有効/無効の状態は再インストール後も残ります。
 
 ```sh
-herdr plugin install devicki/herdr-pager --ref v0.9.0 --yes
+herdr plugin install devicki/herdr-pager --ref v0.9.1 --yes
 herdr plugin uninstall devicki.pager
 ```
 

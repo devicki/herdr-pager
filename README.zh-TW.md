@@ -81,7 +81,7 @@ tailscale serve --bg --https=8446 http://127.0.0.1:2586   # https://<主機>.<ta
 ### 2. 外掛（每個帳號各裝一次）
 
 ```sh
-herdr plugin install devicki/herdr-pager --ref v0.9.0
+herdr plugin install devicki/herdr-pager --ref v0.9.1
 ```
 
 安裝後立即生效，不需要重新啟動。第一次執行時，它也會把 `herdr-pager` 指令連結到 `~/.local/bin`，供腳本、cron 和 shell hook 使用。
@@ -176,7 +176,7 @@ ntfy 會將超過 4096 位元組的訊息轉為附件，而韓文、日文和中
 Herdr 沒有更新指令；請以新的標籤重新安裝。重新安裝後，`pager.conf` 和啟用狀態都會保留。
 
 ```sh
-herdr plugin install devicki/herdr-pager --ref v0.9.0 --yes
+herdr plugin install devicki/herdr-pager --ref v0.9.1 --yes
 herdr plugin uninstall devicki.pager
 ```
 
